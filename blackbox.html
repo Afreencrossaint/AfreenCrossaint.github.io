@@ -207,6 +207,19 @@ width="400" alt="testing our mode">
 <source src="media/animation.mp4" type="video/mp4">
     Your browser does not support the video tag.
 </video>
+<!-- Loads the 3D viewer from the web -->
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+
+<!-- Your scene: drag to spin, scroll to zoom -->
+<model-viewer id="scene" src="media/model.glb"
+    alt="My 3D scene of the black box"
+    camera-controls autoplay shadow-intensity="0.6">
+</model-viewer>
+
+<!-- Pauses the animation, or plays it again -->
+<button onclick="const m = document.getElementById('scene'); m.paused ? m.play() : m.pause();">
+    Play / Pause
+</button>
 <h4>3D Design and Animation in Maya</h4>
 <p>In Maya, we made a model of our Mystery black box we also added a hand that would represent us. To do this we made 3d objects that would represent certain parts of our box. We changed their size, position, rotation, color, etc. We also added details, lighting, and cameras to make the scene more realistic. We used consoled and keyframes to animate the objects and moved the camera to show the scene.</p>
 <video controls autoplay muted loop playsinline>
