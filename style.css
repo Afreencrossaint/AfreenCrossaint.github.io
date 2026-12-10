@@ -12,10 +12,7 @@
     --heading-font: "Bebas Neue", sans-serif;  /* REPLACE: your heading font, from Google Fonts */
     --body-font:    "Lexend", sans-serif;      /* your body font, from Google Fonts */
 }
-<!DOCTYPE html>
-<html>
-<head>
-<style>
+
 
 h1 {
   color: green;
