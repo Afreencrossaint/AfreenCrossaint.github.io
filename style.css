@@ -13,18 +13,6 @@
     --body-font:    "Lexend", sans-serif;      /* your body font, from Google Fonts */
 }
 
-
-h1 {
-  color: green;
-}
-
-h2 {
-  color: red;
-}
-</style>
-</head>
-<body>
-
 /* 3. Below here, use the names: no hex codes, no font names. */
 body {
     max-width: 800px;  /* a readable line length */
@@ -44,6 +32,7 @@ h1 {
     font-size: 40px;
 }
 
+a {
 
 h4 {text:       #F45FFF;
    
